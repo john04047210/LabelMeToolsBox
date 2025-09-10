@@ -1,6 +1,7 @@
 /.cache/
 /.pytest_cache/
 
+/annotation/
 /build/
 /dist/
 /*.egg-info/
