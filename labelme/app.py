@@ -297,7 +297,7 @@ class MainWindow(QtWidgets.QMainWindow):
             text=self.tr("Save With Image Data"),
             slot=self.enableSaveImageWithData,
             tip=self.tr("Save image data in label file"),
-            checkable=True,
+            checkable=False,
             checked=self._config["store_data"],
         )
 
