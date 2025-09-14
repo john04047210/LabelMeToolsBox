@@ -51,6 +51,32 @@ It is written in Python and uses Qt for its graphical interface.
 - [x] Exporting VOC-format dataset for semantic/instance segmentation. ([semantic segmentation](examples/semantic_segmentation), [instance segmentation](examples/instance_segmentation))
 - [x] Exporting COCO-format dataset for instance segmentation. ([instance segmentation](examples/instance_segmentation))
 
+## Run in local mode
+
+There are 3 steps to run the local mode
+
+### Option 1: Install Conda(advise)
+
+For more detail, check ["https://docs.conda.io/projects/conda/en/stable/user-guide/install/index.html"]
+
+```bash
+conda create -n labelme python=3.9
+conda activate labelme
+```
+
+### Option 2: Using pip3
+
+```bash
+pip3 install imgviz loguru matplotlib natsort osam pyqt5 pyyaml scikit-image
+```
+
+For all dependencies packages , check ([pyproject.toml](pyproject.toml)) dependencies
+
+### Option 3: Start local app
+
+```bash
+python run.py
+```
 
 ## Installation
 
